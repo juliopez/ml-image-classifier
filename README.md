@@ -1,5 +1,9 @@
 # Clasificador de piedra, papel o tijera
 
+> **Repositorio histórico.** El material docente vigente se encuentra en [Machine-Learning](https://github.com/juliopez/Machine-Learning) y su [portal educativo](https://juliopez.github.io/Machine-Learning/). Este repositorio conserva los recursos originales y su historial.
+
+Proyecto vigente: [clasificador de imágenes](https://github.com/juliopez/Machine-Learning/tree/main/proyectos/clasificador-imagenes).
+
 Aplicación web con **Streamlit** y **ONNX Runtime** que clasifica imágenes
 en `paper`, `rock` o `scissors`.
 
